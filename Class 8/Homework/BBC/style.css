@@ -1,0 +1,75 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+header {
+    height: 30px;
+    background-color: black;
+    color: white;
+    margin-bottom: 30px;
+}
+
+header nav > * {
+    display: block;
+    float: left;
+    width: 15%;
+}
+
+header nav ul {
+    width: 50%;
+}
+
+nav ul li {
+    float: left;
+    width: 10%;
+}
+
+nav > a,
+nav ul a,
+nav ul li {
+    text-decoration: none;
+    list-style: none;
+    color: white;
+}
+
+header nav input {
+    width: 150px;
+}
+
+.sec-1,
+.sec-2 {
+    height: 400px;
+}
+
+.sec-inner-left,
+.sec-inner-right {
+    width: 50%;
+    float: left;
+}
+
+.sec-inner-right ul li{
+    width: 50%;
+    float: left;
+    height: 200px;
+}
+
+.sec-inner-right ul li,
+.sec-inner-right ul li a {
+    text-decoration: none;
+    list-style: none;
+    color: black;
+}
+
+.sec-2 img {
+    display: block;
+}
+
+.sec-2 .sec-inner-left,
+.sec-2 .sec-inner-middle,
+.sec-2 .sec-inner-right {
+    width: 33.33%;
+    height: 370px;
+    float: left;
+}

@@ -1,0 +1,192 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: black;
+}
+
+body > * {
+    background-color: white;
+    width: 60%;
+    margin: 0 auto;
+}
+
+header {
+    background-color: #66768A;
+    color: white;
+}
+
+header nav {
+    height: 30px;
+    line-height: 30px;
+    font-size: small;
+}
+
+header nav > * {
+    text-align: center;
+    float: left;
+    padding-top: 10px;
+    margin-bottom: 70px;
+}
+
+header nav ul,
+header nav section {
+    width: 25%;
+}
+
+header nav img {
+    width: 50%;
+}
+
+header nav ul li {
+    display: inline-block;
+    margin-right: 5px;
+}
+
+header nav a {
+    text-decoration: none;
+    color: white;
+}
+
+header nav section a {
+    border: 1px solid black;
+    background-color: white;
+    border-radius: 5px;
+    color: black;
+    padding: 5px;
+}
+
+header > section {
+    text-align: center;
+    padding: 0 50px;
+}
+
+header > section h1 {
+    margin-bottom: 30px;
+    font-size: 45px;
+}
+
+header > section p {
+    line-height: 1.5;
+    font-size: 20px;
+    padding-bottom: 200px;
+    margin: 0 65px;
+}
+
+main .section-top {
+    text-align: center;
+    padding: 150px;
+}
+
+main .section-top h2 {
+    margin-bottom: 15px;
+}
+
+main .section-top p {
+    margin: 0 100px;
+    line-height: 1.5;
+}
+
+main .section-middle {
+    background-color: #DBDFE2;
+    display: flow-root;
+}
+
+main .section-middle-left,
+main .section-middle-right {
+    width: 50%;
+    float: left;
+    text-align: center;
+    padding: 100px;
+}
+
+main .section-middle-left section,
+main .section-middle-right section {
+    width: 300px;
+    height: 150px;
+    margin: 0 auto;
+    background-color: #66768A;
+}
+
+main .section-middle-left h3,
+main .section-middle-right h3 {
+    margin-top: 30px;
+}
+
+main .section-middle-left p,
+main .section-middle-right p {
+    margin: 50px 0;
+}
+
+main .section-middle-left a,
+main .section-middle-right a {
+    text-decoration: none;
+    color: black;
+    font-weight: 300;
+    border: 1px solid black;
+    padding: 10px;
+}
+
+main .section-bottom {
+    text-align: center;
+    padding: 150px;
+}
+
+main .section-bottom h2 {
+    margin-bottom: 15px;
+}
+
+main .section-bottom p {
+    margin:  0 100px 50px 100px;
+}
+
+main .section-bottom a {
+    text-decoration: none;
+    color: black;
+    padding: 10px;
+    border: 1px solid black;
+}
+
+footer {
+    background-color: #161F2A;
+    color: white;
+    padding: 50px;
+    display: flow-root;
+}
+
+footer a {
+    text-decoration: none;
+    color: white;
+}
+
+footer .footer-section-top .footer-section-right,
+footer .footer-section-top .footer-section-left {
+    width: 50%;
+}
+
+footer .footer-section-left {
+    float: left;
+    font-size: small;
+}
+
+footer .footer-section-right {
+    float: right;
+    padding-left: 250px;
+    font-size: small;
+}
+
+footer .footer-section-left a,
+footer .footer-section-left span {
+    display: block;
+}
+
+footer .footer-section-bottom {
+    float: left;
+    border-top: 1px solid white;
+    width: 100%;
+    margin-top: 10px;
+    padding-top: 10px;
+}

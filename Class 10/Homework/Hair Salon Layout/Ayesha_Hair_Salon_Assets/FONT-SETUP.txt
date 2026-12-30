@@ -1,0 +1,19 @@
+ORIGINAL FONT SETUP
+
+The original template lists Cinzel for headings and Muli for body text.
+The live demo uses the following Google Fonts link:
+<link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Cinzel%7CMuli&subset">
+
+CSS font-family values:
+headings: "Cinzel", serif
+body text: "Muli", sans-serif
+
+Free font sources:
+https://fonts.google.com/specimen/Cinzel
+https://fonts.google.com/specimen/Mulish
+Mulish is the later name for Muli. If the legacy Muli request is unavailable, use Mulish.
+
+Font Awesome (optional navigation/search/shopping/social icons):
+https://fontawesome.com/download/
+
+Font files are not embedded; the above links allow you to obtain or load them.

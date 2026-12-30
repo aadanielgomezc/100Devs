@@ -1,0 +1,173 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: black;
+}
+
+header,
+main {
+    background-color: #F5F9FC;
+    width: 80%;
+    margin: 0 auto;
+    padding: 0 50px;
+}
+
+header nav {
+    padding: 20px 0;
+}
+
+main, header {
+    display: flow-root;
+}
+
+header nav > * {
+    float: left;
+    width: 33.33%;
+}
+
+header nav ul li {
+    float: left;
+    list-style: none;
+    margin: 0 15px;
+}
+
+header nav a,
+main .section-top a {
+    text-decoration: none;
+    color: black;
+}
+
+header nav > ul + a {
+    padding-left: 100px;
+}
+
+header .header-section-left,
+header .header-section-right {
+    width: 50%;
+    height: 500px;
+    float: left;
+    margin-bottom: 30px;
+}
+
+header .header-section-left {
+    padding: 50px 350px 0 50px;
+}
+
+header .header-section-left h1,
+header .header-section-left p {
+    margin: 20px 0;
+}
+
+main .section-top,
+main .section-bottom {
+    padding: 50px;
+    width: 100%;
+    float: left;
+}
+
+main .sec-top-1,
+main .sec-top-2,
+main .sec-top-3,
+main .sec-top-4 {
+    width: 25%;
+    float: left;
+    padding-right: 100px;
+}
+
+main .sec-top-1 p,
+main .sec-top-2 p,
+main .sec-top-3 p,
+main .sec-top-4 p {
+    margin: 15px 0;
+}
+
+main .section-bottom {
+    padding-right: 900px;
+}
+
+main .section-bottom h2 {
+    font-size: 2rem;
+    margin-bottom: 20px;
+}
+
+@media (max-width: 767px) {
+    header nav ul,
+    header nav ul + a {
+        display: none;
+    }
+
+    header nav {
+        padding: 0;
+        height: 50px;
+    }
+
+    header {
+        padding: 0;
+    }
+
+    header nav a {
+        width: 100%;
+        text-align: center;
+        line-height: 40px;
+        font-size: 2.5rem;
+        font-weight: bolder;
+        color: #2C4458;
+    }
+
+    header .header-section-left,
+    header .header-section-right {
+        width: 100%;
+        float: none;
+        margin: 0;
+        padding: 20px;
+    }
+
+    header .header-section-left h1,
+    header .header-section-left p {
+        margin-bottom: 10px;
+    }
+
+    header .header-section-left > *,
+    header .header-section-left form > * {
+        width: 100%;
+        display: block;
+    }
+
+    header .header-section-left h1 {
+        font-size: 4rem;
+        line-height: .9;
+    }
+
+    header .header-section-left span {
+        font-size: large;
+        color: grey;
+    }
+
+    header .header-section-left form input,
+    header .header-section-left form button {
+        margin-bottom: 15px;
+        height: 40px;
+        border: none;
+    }
+
+    header .header-section-left form input {
+        background-color: #E2EAF0;
+    }
+
+    header .header-section-left form button {
+        background-color: #2C4458;
+        color: white;
+    }
+
+    header .header-section-right img {
+        width: 100%;
+    }
+
+    main {
+        display: none;
+    }
+}
