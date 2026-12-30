@@ -1,0 +1,35 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+header,
+footer {
+    height: 150px;
+    border: 1px solid grey;
+}
+
+footer {
+    border-top: none;
+}
+
+main section {
+    height: 300px;
+    border-left: 1px solid gray;
+    border-right: 1px solid gray;
+    border-bottom: 1px solid gray;
+}
+
+main section + section div {
+    width: 40%;
+    height: 300px;
+    border-right: 1px solid gray;
+    float: left;
+}
+
+main section + section div + div {
+    width: 60%;
+    height: 300px;
+    border-right: none;
+}

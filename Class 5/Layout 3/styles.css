@@ -1,0 +1,30 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+header,
+footer {
+    height: 150px;
+    border: 1px solid gray;
+}
+
+main section {
+    width: 20%;
+    height: 600px;
+    border-left: 1px solid gray;
+    float: left;
+}
+
+.middle-big {
+    width: 40%;
+}
+
+main section + section + section + section {
+    border-right: 1px solid gray;
+}
+
+footer {
+    clear: both;
+}

@@ -1,0 +1,31 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+header,
+footer {
+    width: 100%;
+    height: 200px;
+    clear: both;
+}
+
+.mainSection,
+.footerSection {
+    float: left;
+    width: 33.3333%;
+    height: 200px;
+}
+
+.footerSection {
+    width: 50%;
+    height: 200px;
+}
+
+header,
+footer,
+.mainSection,
+.footerSection {
+    border: 1px solid grey;
+}

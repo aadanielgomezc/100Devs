@@ -1,0 +1,38 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+header,
+footer,
+.sectionTop,
+.sectionLeft,
+.sectionRight {
+    border: 1px solid grey;
+    height: 200px;
+}
+
+header,
+footer {
+    width: 100%;
+    clear: both;
+}
+
+.sectionTop,
+.sectionLeft,
+.sectionRight {
+    float: left;
+}
+
+.sectionTop {
+    width: 100%;
+}
+
+.sectionLeft {
+    width: 40%;
+}
+
+.sectionRight {
+    width: 60%;
+}

@@ -1,0 +1,7 @@
+.auto {
+    height: 200px;
+    width: max-w;
+    background: lightgreen;
+    border: 5px solid darkgreen;
+    margin: auto;
+}

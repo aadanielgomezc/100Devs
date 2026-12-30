@@ -1,0 +1,32 @@
+/* NO classes or IDs */
+
+/* Please make only "Just kidding!" yellow */
+
+/* Please make only "twitter" red and 20px */
+
+/* Please make "Really hot" purple & "Like WILD hot" larger and blue  */
+
+/* Please make only bob and pizza green */
+
+
+header + section h2 {
+    color: yellow;
+}
+
+article + aside a {
+    color: red;
+    font-size: 20px;
+}
+
+section + article h1 + h2 {
+    color: purple;
+}
+
+section + article h2 + h2 {
+    font-size: 40px;
+    color: blue;
+}
+
+ul + ul li a {
+    color: green;
+}
